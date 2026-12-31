@@ -1,0 +1,27 @@
+{
+  "historical": {
+    "file": "专利无效_历史_2026-12-28T103723.xlsx",
+    "cases": 6784,
+    "sha256": "b80966c220f7fd1feac5ed509782cc42cd92d43314bd3eda7b28fd580b02ef75"
+  },
+  "current": {
+    "file": "专利无效_快照_2026-12-31T144106.xlsx",
+    "cases": 6952,
+    "sha256": "6fdfee2414d2b37d8561767d4018f94389492ceed8b200a371b9f1c334420c9d"
+  },
+  "added_cases": 168,
+  "added_cases_with_agency": 158,
+  "alias_sha256": "9add112ff7dc0f153e0292f19678d02f4f97e2a9542c9f55d2567c979c91b831",
+  "ranked_agencies": 28,
+  "rank_movements": {
+    "名次不变": 13,
+    "上升": 9,
+    "下降": 6,
+    "退出主榜": 0
+  },
+  "files_sha256": {
+    "applicant-ranking.csv": "8fa2a5e3a3aa63a600703cd88faa971b6ff0a9a7db2ff97fa859bbfa9127bb9f",
+    "公众号稿.md": "69c7a70798114607caca6435934019805418bb1b9ba170337ae05bc8cc96b425",
+    "专利无效宣告请求人排行榜.xlsx": "818ffe59438877834a8bd41cd6fa1103fcef396ff5b824053284240284d9c25d"
+  }
+}
